@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node13" hassounds="1" apprev="20938" appversion="7.1.4">
+  <panorama id="node13">
+    <input height="960" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="960" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="960" predecode="0" preload="0" width="960"/>
+      <level height="480" predecode="1" preload="1" width="480"/>
+      <preview color="0x808080" strip="1"/>
+      <video startmutedmobile="0" targetview="" startonload="1" level="1" format="equi" endaction="loop">
+        <source url="videos/VID_20260523_174056_00_1751.mp4"/>
+      </video>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="-1.71" pan="70.15"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node13" title="" comment="" datetime="2026:06:10 16:46:25" heading="0" description="" longitude="" author="" info="" source="" customnodeid="" copyright="" latitude=""/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot pan="-47.51" target="" title="Galeri Kraf Tangan" url="{node1}" description="" tilt="-21.72" id="Point01" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node1">
+    <input height="2976" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="2976" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview color="0x808080" strip="1"/>
+      <video startmutedmobile="0" targetview="" startonload="1" level="1" format="equi" endaction="loop">
+        <source url="videos/galeri.mp4"/>
+      </video>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="10.29" pan="95.78"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node1" title="DCIM\Camera01\IMG_20260523_180603_00_177.ins" comment="" datetime="23/5/2026 6:06 PM" heading="0" description="" longitude="102.910944" author="" info="" source="" altitude="64.90" copyright="" customnodeid="" latitude="3.715389"/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot title="DCIM\Camera01\IMG_20260523_111833_00_163.ins" description="" tilt="-10.73" pan="-80.12" skinid="ht_node" target="" url="{node6}" id="Point01" distance="3516.02"/>
+      <hotspot title="Air Terjun" description="" tilt="-10.75" pan="-80.03" skinid="ht_node" target="" url="{node7}" id="Point02" distance="3516.02"/>
+      <hotspot pan="-354.4" target="" title="Kembali" url="{node13}" description="" tilt="-6.03" id="Point03" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node6">
+    <input height="2976" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="2976" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="-1.38" pan="75.75"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node6" title="DCIM\Camera01\IMG_20260523_111833_00_163.ins" comment="" datetime="23/5/2026 11:18 AM" heading="0" description="" longitude="102.940306" author="" info="" source="" altitude="0.00" copyright="" customnodeid="" latitude="3.727278"/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot title="Kembali Ke Galeri" description="" tilt="0.6" pan="-182.01" skinid="ht_node" target="" url="{node1}" id="Point01" distance="3516.02"/>
+      <hotspot pan="-285.76" target="" title="Fertigasi" url="{node7}" description="" tilt="-0.92" id="Point02" skinid="ht_node"/>
+      <hotspot title="Air Terjun" description="" tilt="-3.38" pan="-359.2" skinid="ht_node" target="" url="{node4}" id="Point03" distance="331.552"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input height="2976" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="2976" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="6.02" pan="88.94"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node4" title="DCIM\Camera01\IMG_20260523_104904_00_161.ins" comment="" datetime="23/5/2026 10:49 AM" heading="0" description="" longitude="102.937472" author="" info="" source="" altitude="55.50" copyright="" customnodeid="" latitude="3.726333"/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot title="Pemandangan" description="" tilt="19.01" pan="-293.27" skinid="ht_node" target="" url="{node2}" id="Point01" distance="41.4029"/>
+      <hotspot title="Penanaman Serai" description="" tilt="10.15" pan="-318.56" skinid="ht_node" target="" url="{node3}" id="Point02" distance="43.5945"/>
+      <hotspot title="Kembali " description="" tilt="-3.44" pan="-2.32" skinid="ht_node" target="" url="{node6}" id="Point03" distance="331.552"/>
+      <hotspot title="Air Terjun" description="" tilt="-0.92" pan="-185.04" skinid="ht_node" target="" url="{node11}" id="Point04" distance="4821.4"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input height="2976" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="2976" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="-6.34" pan="15.26"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node2" title="DCIM\Camera01\IMG_20260523_103053_00_159.ins" comment="" datetime="23/5/2026 10:31 AM" heading="0" description="" longitude="102.937806" author="" info="" source="" altitude="87.00" copyright="" customnodeid="" latitude="3.726167"/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot title="Kembali Ke Penanaman Serai" description="" tilt="-25.21" pan="-338.19" skinid="ht_node" target="" url="{node3}" id="Point01" distance="13.769"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input height="2976" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="2976" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="-4.43" pan="-156.13"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node3" title="DCIM\Camera01\IMG_20260523_104255_00_160.ins" comment="" datetime="23/5/2026 10:43 AM" heading="0" description="" longitude="102.937861" author="" info="" source="" altitude="70.30" copyright="" customnodeid="" latitude="3.726278"/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot title="Pemandangan Di Bukit" description="" tilt="22.42" pan="-287.91" skinid="ht_node" target="" url="{node2}" id="Point01" distance="13.769"/>
+      <hotspot title="Kembali " description="" tilt="-2.77" pan="-141.79" skinid="ht_node" target="" url="{node4}" id="Point02" distance="43.5945"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input height="2976" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="2976" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="-3.09" pan="7.04"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node7" title="DCIM\Camera01\IMG_20260523_112002_00_164.ins" comment="" datetime="23/5/2026 11:20 AM" heading="0" description="" longitude="102.940306" author="" info="" source="" altitude="0.00" copyright="" customnodeid="" latitude="3.727278"/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot title="Fertigasi 1" description="" tilt="-6.26" pan="-302.75" skinid="ht_node" target="" url="{node9}" id="Point01" distance="539.502"/>
+      <hotspot pan="-34.82" target="" title="Fertigasi 2" url="{node8}" description="" tilt="-2.94" id="Point02" skinid="ht_node"/>
+      <hotspot pan="-4.75" target="" title="Sungai" url="{node10}" description="" tilt="-2.92" id="Point03" skinid="ht_node"/>
+      <hotspot pan="-180.97" target="" title="DCIM\Camera01\IMG_20260523_111833_00_163.ins" url="{node6}" description="" tilt="0.38" id="Point04" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node8">
+    <input height="2976" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="2976" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="-1.5" pan="-46.3"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node8" title="DCIM\Camera01\IMG_20260523_112332_00_166.ins" comment="" datetime="23/5/2026 11:23 AM" heading="0" description="" longitude="102.940306" author="" info="" source="" altitude="0.00" copyright="" customnodeid="" latitude="3.727278"/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot pan="-51.56" target="" title="Kembali" url="{node7}" description="" tilt="-4.84" id="Point01" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node9">
+    <input height="2976" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="2976" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="-6.76" pan="-102.73"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node9" title="DCIM\Camera01\IMG_20260523_112837_00_167.ins" comment="" datetime="23/5/2026 11:28 AM" heading="0" description="" longitude="102.936139" author="" info="" source="" altitude="45.50" copyright="" customnodeid="" latitude="3.724778"/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot title="Kembali" description="" tilt="-0.85" pan="-100.41" skinid="ht_node" target="" url="{node7}" id="Point01" distance="539.502"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node10">
+    <input height="2976" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="2976" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="-8.9" pan="-4.92"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node10" title="DCIM\Camera01\IMG_20260523_120129_00_168.ins" comment="" datetime="23/5/2026 12:01 PM" heading="0" description="" longitude="" author="" info="" source="" customnodeid="" copyright="" latitude=""/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot pan="-155.78" target="" title="Kembali" url="{node7}" description="" tilt="1.55" id="Point01" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node11">
+    <input height="2976" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="2976" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="8.87" pan="-45.4"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node11" title="DCIM\Camera01\IMG_20260523_123423_00_169.ins" comment="" datetime="23/5/2026 12:34 PM" heading="0" description="" longitude="102.935306" author="" info="" source="" altitude="0.00" copyright="" customnodeid="" latitude="3.769639"/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot title="Kawasan Berkelah" description="" tilt="-0.63" pan="-20.67" skinid="ht_node" target="" url="{node12}" id="Point01" distance="15.4561"/>
+      <hotspot pan="-76.57" target="" title="Checkpoint Seterusnya" url="{node17}" description="" tilt="0.55" id="Point02" skinid="ht_node"/>
+      <hotspot title="Kembali" description="" tilt="2.59" pan="-248.14" skinid="ht_node" target="" url="{node4}" id="Point03" distance="4821.4"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node12">
+    <input height="2976" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="2976" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="2976" predecode="0" preload="0" width="2976"/>
+      <level height="1488" predecode="0" preload="0" width="1488"/>
+      <level height="744" predecode="0" preload="0" width="744"/>
+      <level height="372" predecode="1" preload="1" width="372"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="1.09" pan="-96.86"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node12" title="DCIM\Camera01\IMG_20260523_124015_00_170.ins" comment="" datetime="23/5/2026 12:40 PM" heading="0" description="" longitude="102.935306" author="" info="" source="" altitude="83.40" copyright="" customnodeid="" latitude="3.769778"/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot title="Kembali" description="" tilt="-1.27" pan="-282.41" skinid="ht_node" target="" url="{node11}" id="Point01" distance="15.4561"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node17">
+    <input height="960" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node17/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="960" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="960" predecode="0" preload="0" width="960"/>
+      <level height="480" predecode="1" preload="1" width="480"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="-2.5" pan="-64.45"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node17" title="" comment="" datetime="2026:06:10 16:45:52" heading="0" description="" longitude="" author="" info="" source="" customnodeid="" copyright="" latitude=""/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot pan="-252.58" target="" title="Suasana" url="{node15}" description="" tilt="-21.04" id="Point01" skinid="ht_node"/>
+      <hotspot pan="-63.1" target="" title="Mendaki" url="{node18}" description="" tilt="3.21" id="Point02" skinid="ht_node"/>
+      <hotspot pan="-215.48" target="" title="Kembali" url="{node11}" description="" tilt="-14.27" id="Point03" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node18">
+    <input height="960" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node18/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="960" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="960" predecode="0" preload="0" width="960"/>
+      <level height="480" predecode="1" preload="1" width="480"/>
+      <preview color="0x808080" strip="1"/>
+      <video startmutedmobile="0" targetview="" startonload="1" level="1" format="equi" endaction="loop">
+        <source url="videos/VID_20260523_130218_00_174.mp4"/>
+      </video>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="-1.93" pan="106.82"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node18" title="" comment="" datetime="2026:06:10 16:45:52" heading="0" description="" longitude="" author="" info="" source="" customnodeid="" copyright="" latitude=""/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot pan="-79.53" target="" title="Kembali" url="{node17}" description="" tilt="-14.96" id="Point01" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node15">
+    <input height="960" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" width="960" overlap="1" levelbias="0.400" levelbiashidpi="1.000">
+      <level height="960" predecode="0" preload="0" width="960"/>
+      <level height="480" predecode="1" preload="1" width="480"/>
+      <preview color="0x808080" strip="1"/>
+      <video startmutedmobile="0" targetview="" startonload="1" level="1" format="equi" endaction="loop">
+        <source url="videos/VID_20260523_125958_00_173.mp4"/>
+      </video>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="4" fov="100" tilt="-2.22" pan="-147.25"/>
+      <flyin projection="9" fov="170" tilt="-90" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" tilt="90" fovstereographic="330" pan="360"/>
+    </view>
+    <userdata tags="Desktop" nodeid="node15" title="" comment="" datetime="2026:06:10 16:45:35" heading="0" description="" longitude="" author="" info="" source="" customnodeid="" copyright="" latitude=""/>
+    <hotspots width="180" height="20" wordwrap="1" smoothmovement="0">
+      <label height="20" backgroundcolor="0xffffff" textalpha="1" enabled="1" backgroundalpha="1" width="180" borderalpha="1" border="1" wordwrap="1" borderradius="1" background="1" textcolor="0x000000" bordercolor="0x000000"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" mode="0" bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1"/>
+      <hotspot pan="-252.05" target="" title="Kembali" url="{node17}" description="" tilt="-0.21" id="Point01" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" delay="none" softedge="0" zoomfov="40" blendcolor="0x000000" enabled="1" zoomin="0" zoomafterinfov="140" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="40"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control hideabout="0" sensitivity="8" zoomcentercursor="1" lockedkeyboardzoom="0" contextfullscreen="1" contextvr="1" contextprojections="0" simulatemass="1" lockedkeyboard="0" lockedmouse="0" invertwheel="0" invertcontrol="1" rubberband="0" dblclickfullscreen="0" lockedwheel="0" speedwheel="1"/>
+    <vr defaulthsscale="100" toggleskinbutton="1" skinbuttonposition="0"/>
+  </panorama>
+  <masternode>
+    <userdata author="" tags="" title="" comment="" copyright="" description=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
